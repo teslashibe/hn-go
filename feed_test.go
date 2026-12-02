@@ -389,10 +389,10 @@ func TestParseUserSettings_ShowDeadFalse(t *testing.T) {
 
 func TestParseSelectBool(t *testing.T) {
 	tests := []struct {
-		name string
-		html string
+		name  string
+		html  string
 		field string
-		want bool
+		want  bool
 	}{
 		{
 			name:  "yes selected",

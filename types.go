@@ -58,17 +58,17 @@ type FirebaseUpdates struct {
 
 // Story is a single row scraped from an HN list page.
 type Story struct {
-	ID      int       `json:"id"`
-	Rank    int       `json:"rank"`
-	Title   string    `json:"title"`
-	URL     string    `json:"url"`    // empty for text / Ask HN posts
-	Domain  string    `json:"domain"` // e.g. "github.com"
-	Author  string    `json:"author"`
-	Points  int       `json:"points"`
-	Comments int      `json:"comments"`
-	TimeAgo string    `json:"time_ago"`
-	Age     time.Time `json:"age"`
-	Type    string    `json:"type"` // "story" | "ask" | "show" | "job"
+	ID       int       `json:"id"`
+	Rank     int       `json:"rank"`
+	Title    string    `json:"title"`
+	URL      string    `json:"url"`    // empty for text / Ask HN posts
+	Domain   string    `json:"domain"` // e.g. "github.com"
+	Author   string    `json:"author"`
+	Points   int       `json:"points"`
+	Comments int       `json:"comments"`
+	TimeAgo  string    `json:"time_ago"`
+	Age      time.Time `json:"age"`
+	Type     string    `json:"type"` // "story" | "ask" | "show" | "job"
 
 	// Per-item HMAC tokens extracted from the page. These are session-scoped
 	// and required for action calls. They are empty for already-voted items.
@@ -206,12 +206,12 @@ type ReplyForm struct {
 
 // UserSettings represents the editable profile fields from /user?id=<name>.
 type UserSettings struct {
-	ID      string
-	HMAC    string
-	Email   string
-	MaxVis  string // maxv – min visibility threshold
-	MinAge  string // mina – minimum age in minutes
-	Delay   string // comment delay in minutes
+	ID       string
+	HMAC     string
+	Email    string
+	MaxVis   string // maxv – min visibility threshold
+	MinAge   string // mina – minimum age in minutes
+	Delay    string // comment delay in minutes
 	ShowDead bool
 	NoPro    bool
 }

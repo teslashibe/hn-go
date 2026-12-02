@@ -144,8 +144,8 @@ func (c *Client) Submit(ctx context.Context, form *SubmitForm, title, storyURL, 
 	}
 
 	vals := url.Values{
-		"fnid": {form.FNID},
-		"fnop": {form.FNOP},
+		"fnid":  {form.FNID},
+		"fnop":  {form.FNOP},
 		"title": {title},
 		"url":   {storyURL},
 		"text":  {text},
@@ -203,14 +203,14 @@ func (c *Client) UpdateUserSettings(ctx context.Context, s *UserSettings) error 
 		noPro = "yes"
 	}
 	_, err := c.hnPost(ctx, "/user", url.Values{
-		"id":     {s.ID},
-		"hmac":   {s.HMAC},
-		"email":  {s.Email},
-		"maxv":   {s.MaxVis},
-		"mina":   {s.MinAge},
-		"delay":  {s.Delay},
-		"showd":  {showDead},
-		"nopro":  {noPro},
+		"id":    {s.ID},
+		"hmac":  {s.HMAC},
+		"email": {s.Email},
+		"maxv":  {s.MaxVis},
+		"mina":  {s.MinAge},
+		"delay": {s.Delay},
+		"showd": {showDead},
+		"nopro": {noPro},
 	})
 	return err
 }

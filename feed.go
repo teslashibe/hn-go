@@ -204,15 +204,15 @@ var (
 	reCommentID     = regexp.MustCompile(`^\s*id="(\d+)"`)
 	reReplyGoto     = regexp.MustCompile(`reply\?id=(\d+)&amp;goto=([^"]+)`)
 
-	reInputVal  = regexp.MustCompile(`name="([^"]+)"[^>]+value="([^"]*)"`)
-	reFNID      = regexp.MustCompile(`name="fnid"\s+value="([^"]+)"`)
-	reFNOP      = regexp.MustCompile(`name="fnop"\s+value="([^"]+)"`)
-	reHMAC      = regexp.MustCompile(`name="hmac"\s+value="([^"]+)"`)
-	reGoto      = regexp.MustCompile(`name="goto"\s+value="([^"]+)"`)
+	reInputVal = regexp.MustCompile(`name="([^"]+)"[^>]+value="([^"]*)"`)
+	reFNID     = regexp.MustCompile(`name="fnid"\s+value="([^"]+)"`)
+	reFNOP     = regexp.MustCompile(`name="fnop"\s+value="([^"]+)"`)
+	reHMAC     = regexp.MustCompile(`name="hmac"\s+value="([^"]+)"`)
+	reGoto     = regexp.MustCompile(`name="goto"\s+value="([^"]+)"`)
 
 	// newcomments-specific
 	reOnStory = regexp.MustCompile(`on: <a href="item\?id=(\d+)"[^>]*>([^<]+)<`)
-	reContext  = regexp.MustCompile(`context.*?item\?id=(\d+)#(\d+)`)
+	reContext = regexp.MustCompile(`context.*?item\?id=(\d+)#(\d+)`)
 )
 
 func parseStories(body []byte) ([]Story, error) {
