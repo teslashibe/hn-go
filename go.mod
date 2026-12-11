@@ -2,11 +2,11 @@ module github.com/teslashibe/hn-go
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/teslashibe/mcptool v0.1.0
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.64.0
 )
 
 require (
